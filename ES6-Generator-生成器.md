@@ -8,6 +8,10 @@
 
 感谢大神 [IT浪人](https://www.itlr.cc/) 的解释
 
+## 作用
+
+- 悬停/挂起 流程
+
 ## 迭代器（iterator + for...of）
 
 ES6 中除了新特性外，还有一个新的规范，那就是关于迭代的规范，他包括两部分分别是 “可迭代规范（iterable protocol）” 和 “迭代器规范（iterator protocol）”。任何实现了前者的对象，都可以进行 `for…of` 循环。
